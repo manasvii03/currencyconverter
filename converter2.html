@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Currency Converter</title>
+    <link rel="stylesheet" type="text/css" href="converter.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bodyContent">
+      <div class="white-box1">
+        <h2 class="header">CURRENCY CONVERTER</h2>
+        <div class="grid">
+          <input
+            type="text"
+            placeholder="Starting currency code"
+            class="input-box"
+            id="fromCurrency"
+          />
+
+          <div id="selectContainer1"></div>
+          <input
+            type="text"
+            placeholder="Ending currency code"
+            class="input-box"
+            id="toCurrency"
+          />
+          <div id="selectContainer2"></div>
+        </div>
+        <div class="buttonContainer1">
+          <input
+            type="text"
+            placeholder="Enter amount"
+            class="input-box"
+            id="amount"
+          />
+        </div>
+        <div class="buttonContainer1">
+          <button class="convert" onclick="fetchData()">Convert</button>
+        </div>
+        <div>
+          <h4 class="output"></h4>
+        </div>
+      </div>
+    </div>
+
+    <div class="bodyContent">
+      <div class="white-box2">
+        <h2 class="header">CURRENCY EXCHANGE ARBITRAGE</h2>
+        <div>
+          <p class="output2"></p>
+          <p class="profit"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="converter2.js"></script>
+  </body>
+</html>

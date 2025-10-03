@@ -1,0 +1,68 @@
+body {
+    margin: 50px;
+    background-image: url(exhange-rate.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-bottom: 500px;
+  }
+  .bodyContent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+  }
+  .white-box1 {
+    background-color: white;
+    width: 600px;
+    height: 350px;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  .white-box2 {
+    background-color: white;
+    width: 600px;
+    height: 200px;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    margin-top: 20px;
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+  .header {
+    font-family: "Gravitas One";
+    font-weight: 400;
+    text-align: center;
+  }
+  .input-box {
+    padding: 10px;
+  }
+  .convert {
+    padding: 10px 20px;
+    background-color: lightgreen;
+    border-radius: 5px;
+  }
+  .convert:hover {
+    background-color: gray;
+  }
+  .buttonContainer1 {
+    text-align: center;
+    margin-top: 20px;
+  }
+  .output,
+  .output2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: larger;
+  }
+  .profit {
+    margin-top: 10px;
+    color: darkblue;
+    text-align: center;
+    font-size: larger;
+  }
